@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LaptrinhgameBad-End\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\controllers\\apigamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\controllers\\apigamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\userinformationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\userinformationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\viewmodel\\ratingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\viewmodel\\ratingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\levelresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\levelresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\gamelevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\gamelevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\levelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\levelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\laptrinhgamebad-end\\lab2\\lab2\\lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserInformationVM.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\UserInformationVM.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\UserInformationVM.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\UserInformationVM.cs",
+              "RelativeToolTip": "Lab2\\Models\\UserInformationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:31:19.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RatingVM.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\ViewModel\\RatingVM.cs",
+              "RelativeDocumentMoniker": "Lab2\\ViewModel\\RatingVM.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\ViewModel\\RatingVM.cs",
+              "RelativeToolTip": "Lab2\\ViewModel\\RatingVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:05:17.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LevelResultDTO.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\LevelResultDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\LevelResultDTO.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\LevelResultDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\LevelResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:58:20.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "APIGameController.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Controllers\\APIGameController.cs",
+              "RelativeDocumentMoniker": "Lab2\\Controllers\\APIGameController.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Controllers\\APIGameController.cs",
+              "RelativeToolTip": "Lab2\\Controllers\\APIGameController.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAgwCYBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T20:42:13.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\RegisterDTO.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\RegisterDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:46:23.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponseApi.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\ResponseApi.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\ResponseApi.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\ResponseApi.cs",
+              "RelativeToolTip": "Lab2\\Models\\ResponseApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:50:21.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LevelResult.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\LevelResult.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\LevelResult.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\LevelResult.cs",
+              "RelativeToolTip": "Lab2\\Models\\LevelResult.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:41:37.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Lab2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Lab2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:22:29.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Lab2\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:19:37.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\Question.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\Question.cs",
+              "RelativeToolTip": "Lab2\\Models\\Question.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:11:48.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Region.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\Region.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\Region.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\Region.cs",
+              "RelativeToolTip": "Lab2\\Models\\Region.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:09:55.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameLevel.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\GameLevel.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\GameLevel.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Models\\GameLevel.cs",
+              "RelativeToolTip": "Lab2\\Models\\GameLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:08:37.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Lab2.csproj",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Lab2.csproj",
+              "RelativeDocumentMoniker": "Lab2\\Lab2.csproj",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Lab2.csproj",
+              "RelativeToolTip": "Lab2\\Lab2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T08:21:51.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\appsettings.json",
+              "RelativeDocumentMoniker": "Lab2\\appsettings.json",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\appsettings.json",
+              "RelativeToolTip": "Lab2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T08:18:07.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2\\Program.cs",
+              "ToolTip": "D:\\LaptrinhgameBad-End\\Lab2\\Lab2\\Program.cs",
+              "RelativeToolTip": "Lab2\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:16:11.768Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

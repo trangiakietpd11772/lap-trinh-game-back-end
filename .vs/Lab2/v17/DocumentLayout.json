@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\drive-download-20251122T154128Z-1-001\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\controllers\\apigamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\controllers\\apigamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\levelresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\levelresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\viewmodel\\ratingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\viewmodel\\ratingvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\userinformationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\userinformationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\userinformationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\userinformationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\dto\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\dto\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\levelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\levelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\models\\gamelevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\models\\gamelevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\lab2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|d:\\drive-download-20251122t154128z-1-001\\lab2\\dto\\checkotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC91A965-45C8-4B92-8B79-5E3AE6251239}|Lab2\\Lab2.csproj|solutionrelative:lab2\\dto\\checkotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResetPasswordDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\DTO\\ResetPasswordDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\DTO\\ResetPasswordDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\DTO\\ResetPasswordDTO.cs",
+              "RelativeToolTip": "Lab2\\DTO\\ResetPasswordDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:29:30.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CheckOTPDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\DTO\\CheckOTPDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\DTO\\CheckOTPDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\DTO\\CheckOTPDTO.cs",
+              "RelativeToolTip": "Lab2\\DTO\\CheckOTPDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:13:15.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "Lab2\\Service\\EmailService.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Service\\EmailService.cs",
+              "RelativeToolTip": "Lab2\\Service\\EmailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:37:15.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailRequest.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\EmailRequest.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\EmailRequest.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\EmailRequest.cs",
+              "RelativeToolTip": "Lab2\\Models\\EmailRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:35:42.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\EmailSettings.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "Lab2\\Models\\EmailSettings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:34:53.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserInformationDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\UserInformationDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\UserInformationDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\UserInformationDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\UserInformationDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:20:15.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangePasswordDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ChangePasswordDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\ChangePasswordDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ChangePasswordDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\ChangePasswordDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:12:24.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserInformationVM.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\UserInformationVM.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\UserInformationVM.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\UserInformationVM.cs",
+              "RelativeToolTip": "Lab2\\Models\\UserInformationVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:31:19.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RatingVM.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\ViewModel\\RatingVM.cs",
+              "RelativeDocumentMoniker": "Lab2\\ViewModel\\RatingVM.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\ViewModel\\RatingVM.cs",
+              "RelativeToolTip": "Lab2\\ViewModel\\RatingVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:05:17.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelResultDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\LevelResultDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\LevelResultDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\LevelResultDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\LevelResultDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:58:20.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "APIGameController.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Controllers\\APIGameController.cs",
+              "RelativeDocumentMoniker": "Lab2\\Controllers\\APIGameController.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Controllers\\APIGameController.cs",
+              "RelativeToolTip": "Lab2\\Controllers\\APIGameController.cs",
+              "ViewState": "AQIAAMsBAAAAAAAAAAD4v/YBAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T20:42:13.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\RegisterDTO.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\RegisterDTO.cs",
+              "RelativeToolTip": "Lab2\\Models\\RegisterDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:46:23.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResponseApi.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ResponseApi.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\ResponseApi.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ResponseApi.cs",
+              "RelativeToolTip": "Lab2\\Models\\ResponseApi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:50:21.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LevelResult.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\LevelResult.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\LevelResult.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\LevelResult.cs",
+              "RelativeToolTip": "Lab2\\Models\\LevelResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:41:37.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Lab2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Lab2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:22:29.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Lab2\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:19:37.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\Question.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\Question.cs",
+              "RelativeToolTip": "Lab2\\Models\\Question.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:11:48.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Region.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\Region.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\Region.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\Region.cs",
+              "RelativeToolTip": "Lab2\\Models\\Region.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:09:55.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GameLevel.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\GameLevel.cs",
+              "RelativeDocumentMoniker": "Lab2\\Models\\GameLevel.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Models\\GameLevel.cs",
+              "RelativeToolTip": "Lab2\\Models\\GameLevel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:08:37.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Lab2.csproj",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Lab2.csproj",
+              "RelativeDocumentMoniker": "Lab2\\Lab2.csproj",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Lab2.csproj",
+              "RelativeToolTip": "Lab2\\Lab2.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T08:21:51.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\appsettings.json",
+              "RelativeDocumentMoniker": "Lab2\\appsettings.json",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\appsettings.json",
+              "RelativeToolTip": "Lab2\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T08:18:07.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Program.cs",
+              "RelativeDocumentMoniker": "Lab2\\Program.cs",
+              "ToolTip": "D:\\drive-download-20251122T154128Z-1-001\\Lab2\\Program.cs",
+              "RelativeToolTip": "Lab2\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:16:11.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
